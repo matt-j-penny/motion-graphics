@@ -1,6 +1,6 @@
 # Motion-graphics catalogue
 
-One entry per repo or skill. "URL: confirm" means the exact repo wasn't recorded: find it by name, check it's the one described, and write the URL here once confirmed.
+One entry per repo or skill. "URL: confirm" means the exact repo isn't settled: check the candidates against the description and write the URL here once confirmed.
 
 ## HyperFrames
 - URL: https://github.com/heygen-com/hyperframes (skills: `npx skills add heygen-com/hyperframes`)
@@ -15,7 +15,7 @@ One entry per repo or skill. "URL: confirm" means the exact repo wasn't recorded
 - Notes:
 
 ## lemo-opuscar
-- URL: confirm
+- URL: https://github.com/lemomo-ai/lemo-opuscar
 - Best for: title sequences, intros and short mood films in a strong film style. 66 styles, each a style guide plus a demo film (paper cut, neon noir, ink wash, retro sci-fi).
 - Output: code-rendered film; pick a style and follow its rules for colour, light, camera and sound.
 - Notes:
@@ -39,19 +39,19 @@ One entry per repo or skill. "URL: confirm" means the exact repo wasn't recorded
 - Notes:
 
 ## pixelfx
-- URL: confirm
+- URL: https://github.com/patch-gg/pixelfx
 - Best for: retro and gaming content: 244 pixel-art effects (fire, explosions, magic, weather), transitions with character.
 - Output: coded animations you can drop in and recolour; ships a Claude Code skill for new effects.
 - Notes:
 
 ## Prompt packs (opus-video-prompts and similar)
-- URL: confirm
+- URL: https://github.com/joeseesun/opus-video-prompts (also https://github.com/yihui-dev/awesome-opus5-5-videos)
 - Best for: a fast starting point when the user wants a "viral" code-made visual (mosaics, UI morphs). Copy a prompt, then restyle.
 - Output: prompts for code-rendered animations.
 - Notes:
 
 ## Claude Animation Base
-- URL: confirm
+- URL: https://github.com/JohnHeibel/ClaudeAnimationBase
 - Best for: hand-painted cartoon animation, the Clawd explainer look.
 - Output: starter kit for character animation.
 - Notes: the creator rejects cartoony looks for normal explainers; use only when asked for this style.
@@ -63,12 +63,12 @@ One entry per repo or skill. "URL: confirm" means the exact repo wasn't recorded
 - Notes:
 
 ## video-shotcraft
-- URL: confirm
+- URL: https://github.com/Vincentwei1021/video-shotcraft
 - Best for: promo and product-launch videos: shot planning plus rendered promo sequences.
 - Output: full promo video.
 - Notes:
 
 ## Isometric explainer
-- URL: confirm (the creator's isometric explainer reference)
+- URL: confirm. Candidates: https://github.com/vn-envy/isometric-explainers, https://github.com/ai42e-channel/style-isometric-explainer
 - Best for: isometric diagrams explaining how something works.
 - Notes:
